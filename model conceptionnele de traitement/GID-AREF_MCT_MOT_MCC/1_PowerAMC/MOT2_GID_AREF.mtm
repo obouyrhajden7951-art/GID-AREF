@@ -1,0 +1,1550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?PowerDesigner AppLocale="UTF16" ID="{290DA8BF-2B9A-4BAB-88F1-AAC922CF77B7}" Label="" LastModificationDate="1797928235" Name="MOT2_GID_AREF" Objects="21" Symbols="43" Type="{8B5D3680-2056-4280-8B77-FBE8472CB1A8}" signature="MTM_MODEL_XML" version="15.1.0.2850"?>
+<!-- Veuillez ne pas modifier ce fichier -->
+
+<Model xmlns:a="attribute" xmlns:c="collection" xmlns:o="object">
+
+<o:RootObject Id="o1">
+<c:Children>
+<o:Model Id="o2">
+<a:ObjectID>290DA8BF-2B9A-4BAB-88F1-AAC922CF77B7</a:ObjectID>
+<a:Name>MOT2_GID_AREF</a:Name>
+<a:Code>MOT2_GID_AREF</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:ModelOptionsText>[ModelOptions]
+
+[ModelOptions\Merise Process Model options]
+CaseSensitive=No
+DisplayName=Yes
+EnableTrans=No
+EnableRequirements=No
+ActnReuse=Yes
+ActnUnique=Yes
+TaskReuse=Yes
+TaskUnique=Yes
+
+[ModelOptions\Merise Process Model options\NamingOptionsTemplates]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPCKG]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPCKG\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPCKG\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTR]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTR\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTR\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMFLOW]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMFLOW\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMFLOW\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMDATA]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMDATA\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMDATA\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMOPER]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMOPER\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMOPER\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPHAS]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPHAS\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMPHAS\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMEVNT]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMEVNT\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMEVNT\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTN]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTN\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMACTN\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMTASK]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMTASK\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMTASK\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMMODU]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMMODU\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\MTMMODU\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FILO]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FILO\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=&quot;\/:*?&lt;&gt;|&quot;
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FILO\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_. &quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMEOBJ]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMEOBJ\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMEOBJ\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMELNK]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMELNK\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\FRMELNK\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\DefaultClass]
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\DefaultClass\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Merise Process Model options\ClssNamingOptions\DefaultClass\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion</a:ModelOptionsText>
+<c:OrganizationalDiagrams>
+<o:OrganizationalDiagram Id="o3">
+<a:ObjectID>54734EC7-9192-4264-BB9C-3A6ABB848514</a:ObjectID>
+<a:Name>MOT2 - Achat, budget et acces</a:Name>
+<a:Code>MOT2_ACHAT_BUDGET_ET_ACCES</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:DisplayPreferences>[DisplayPreferences]
+
+[DisplayPreferences\MOT]
+
+[DisplayPreferences\General]
+Adjust to text=Yes
+Snap Grid=No
+Constrain Labels=Yes
+Display Grid=No
+Show Page Delimiter=Yes
+Grid size=0
+Graphic unit=2
+Window color=255, 255, 255
+Background image=
+Background mode=8
+Watermark image=
+Watermark mode=8
+Show watermark on screen=No
+Gradient mode=0
+Gradient end color=255, 255, 255
+Show Swimlane=No
+SwimlaneVert=Yes
+TreeVert=No
+CompDark=0
+
+[DisplayPreferences\Object]
+Mode=2
+Trunc Length=40
+Word Length=40
+Word Text=!&quot;&quot;#$%&amp;&#39;()*+,-./:;&lt;=&gt;?@[\]^_`{|}~
+Shortcut IntIcon=Yes
+Shortcut IntLoct=Yes
+Shortcut IntFullPath=No
+Shortcut IntLastPackage=Yes
+Shortcut ExtIcon=Yes
+Shortcut ExtLoct=No
+Shortcut ExtFullPath=No
+Shortcut ExtLastPackage=Yes
+Shortcut ExtIncludeModl=Yes
+EObjShowStrn=Yes
+ExtendedObject.Comment=No
+ExtendedObject.IconPicture=No
+ExtendedObject_SymbolLayout=&lt;Form&gt;[CRLF] &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Nom de l&amp;#39;objet&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF] &lt;Separator Name=&quot;Séparateur&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Commentaire&quot; Attribute=&quot;Comment&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;LEFT&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Icône&quot; Attribute=&quot;IconPicture&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF]&lt;/Form&gt;
+ELnkShowStrn=Yes
+ELnkShowName=Yes
+ExtendedLink_SymbolLayout=&lt;Form&gt;[CRLF] &lt;Form Name=&quot;Centre&quot; &gt;[CRLF]  &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF]  &lt;StandardAttribute Name=&quot;Nom&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;/Form&gt;[CRLF] &lt;Form Name=&quot;Source&quot; &gt;[CRLF] &lt;/Form&gt;[CRLF] &lt;Form Name=&quot;Destination&quot; &gt;[CRLF] &lt;/Form&gt;[CRLF]&lt;/Form&gt;
+FileObject.Stereotype=No
+FileObject.DisplayName=Yes
+FileObject.LocationOrName=No
+FileObject.IconPicture=No
+FileObject.IconMode=Yes
+FileObject_SymbolLayout=&lt;Form&gt;[CRLF] &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;ExclusiveChoice Name=&quot;Choix exclusif&quot; Mandatory=&quot;Yes&quot; Display=&quot;HorizontalRadios&quot; &gt;[CRLF]  &lt;StandardAttribute Name=&quot;Nom&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF]  &lt;StandardAttribute Name=&quot;Emplacement&quot; Attribute=&quot;LocationOrName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;/ExclusiveChoice&gt;[CRLF] &lt;StandardAttribute Name=&quot;Icône&quot; Attribute=&quot;IconPicture&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF]&lt;/Form&gt;
+PckgShowStrn=Yes
+Package.Comment=No
+Package.IconPicture=No
+Package_SymbolLayout=
+Display Model Version=Yes
+Phase.IconPicture=No
+Phase_SymbolLayout=
+Event.IconPicture=No
+Event_SymbolLayout=
+Actor.IconPicture=No
+Actor_SymbolLayout=
+PhasShowStrn=Yes
+PhasShowTask=Yes
+PhasShowEmRu=Yes
+PhEmShowStrn=Yes
+PhTrShowStrn=Yes
+EvntShowStrn=Yes
+EmRuShowStrn=Yes
+TaskShowStrn=Yes
+
+[DisplayPreferences\Symbol]
+
+[DisplayPreferences\Symbol\FRMEOBJ]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=6000
+Height=2000
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=64
+Brush gradient color=192 192 192
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 255 128 128
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\FRMELNK]
+CENTERFont=Arial,8,N
+CENTERFont color=0, 0, 0
+Line style=1
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\FILO]
+OBJSTRNFont=Arial,8,N
+OBJSTRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LCNMFont=Arial,8,N
+LCNMFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=3600
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMPCKG]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=3600
+Brush color=255 255 192
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 178 178 178
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\USRDEPD]
+OBJXSTRFont=Arial,8,N
+OBJXSTRFont color=0, 0, 0
+Line style=1
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=2 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\Free Symbol]
+Free TextFont=Arial,8,N
+Free TextFont color=0, 0, 0
+Line style=0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMPHAS]
+SYNCFont=Arial,8,N
+SYNCFont color=0, 0, 0
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+TasksFont=Arial,8,N
+TasksFont color=0, 0, 0
+EmissionRulesFont=Arial,8,N
+EmissionRulesFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=6000
+Height=6000
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=64
+Brush gradient color=226 226 226
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 0
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMEVNT]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+ALIAFont=Arial,8,N
+ALIAFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=Yes
+Keep center=Yes
+Keep size=No
+Width=4000
+Height=4000
+Brush color=223 255 223
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=512
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 0
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMPHTR]
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+Line style=1
+Pen=1 0 0 0 0
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMPHEM]
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+Line style=1
+Pen=1 0 0 0 0
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\MTMACTR]
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4000
+Height=2000
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=253 237 181
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 128
+Shadow color=192 192 192
+Shadow=0</a:DisplayPreferences>
+<a:PageMargins>((124,139), (170,139))</a:PageMargins>
+<a:PageOrientation>-5292</a:PageOrientation>
+<a:PaperSource>-5292</a:PaperSource>
+<c:Symbols>
+<o:TextSymbol Id="o11">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Text>MOT 2 — Préparation de l'achat, gestion budgétaire et accès</a:Text>
+<a:Rect>((0,1550), (43300,2450))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>0</a:LineColor>
+<a:DashStyle>7</a:DashStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:TextSymbol>
+<o:RectangleSymbol Id="o12">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-5200), (43300,0))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16579063</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o14">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-5200), (6500,0))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o13"/>
+</c:Object>
+</o:ActorSymbol>
+<o:RectangleSymbol Id="o15">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-10400), (43300,-5200))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16777215</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o17">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-10400), (6500,-5200))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o16"/>
+</c:Object>
+</o:ActorSymbol>
+<o:RectangleSymbol Id="o18">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-15600), (43300,-10400))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16579063</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o20">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-15600), (6500,-10400))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o19"/>
+</c:Object>
+</o:ActorSymbol>
+<o:RectangleSymbol Id="o21">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-20800), (43300,-15600))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16777215</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o23">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-20800), (6500,-15600))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o22"/>
+</c:Object>
+</o:ActorSymbol>
+<o:RectangleSymbol Id="o24">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-26000), (43300,-20800))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16579063</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o26">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-26000), (6500,-20800))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o25"/>
+</c:Object>
+</o:ActorSymbol>
+<o:RectangleSymbol Id="o27">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-31200), (43300,-26000))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>16777215</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:ActorSymbol Id="o29">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((0,-31200), (6500,-26000))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>10066329</a:LineColor>
+<a:FillColor>15854051</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Actor Ref="o28"/>
+</c:Object>
+</o:ActorSymbol>
+<o:PolylineSymbol Id="o30">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((10250,-11100), (13550,-4500))</a:Rect>
+<a:ListOfPoints>((10250,-4500),(13550,-11100))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o31">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((16700,-13000), (17500,-13000))</a:Rect>
+<a:ListOfPoints>((16700,-13000),(17500,-13000))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o32">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((21600,-11100), (23000,-9700))</a:Rect>
+<a:ListOfPoints>((21600,-11100),(23000,-9700))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o33">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((26800,-11100), (28200,-9700))</a:Rect>
+<a:ListOfPoints>((26800,-9700),(28200,-11100))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o34">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((32300,-13000), (33100,-13000))</a:Rect>
+<a:ListOfPoints>((32300,-13000),(33100,-13000))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o35">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((35300,-26700), (35300,-14900))</a:Rect>
+<a:ListOfPoints>((35300,-14900),(35300,-26700))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o36">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((37500,-13000), (38300,-13000))</a:Rect>
+<a:ListOfPoints>((37500,-13000),(38300,-13000))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o37">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((16700,-18200), (17500,-18200))</a:Rect>
+<a:ListOfPoints>((16700,-18200),(17500,-18200))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o38">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((20650,-26700), (23950,-20100))</a:Rect>
+<a:ListOfPoints>((20650,-20100),(23950,-26700))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PolylineSymbol Id="o39">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((16400,-26700), (17800,-25300))</a:Rect>
+<a:ListOfPoints>((16400,-25300),(17800,-26700))</a:ListOfPoints>
+<a:ArrowStyle>8</a:ArrowStyle>
+<a:LineColor>3355443</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontName>Arial,11,N</a:FontName>
+</o:PolylineSymbol>
+<o:PhaseSymbol Id="o41">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((7100,-4550), (11500,-650))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>693944</a:LineColor>
+<a:FillColor>12120319</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o40"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o43">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((12300,-14950), (16700,-11050))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o42"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o45">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((17500,-14950), (21900,-11050))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o44"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o47">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((22700,-9750), (27100,-5850))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>693944</a:LineColor>
+<a:FillColor>12120319</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o46"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o49">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((27900,-14950), (32300,-11050))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o48"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o51">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((33100,-14950), (37500,-11050))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o50"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o53">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((33100,-30550), (37500,-26650))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>3968060</a:LineColor>
+<a:FillColor>13954261</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o52"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o55">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((38300,-14950), (42700,-11050))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o54"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o57">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((12300,-20150), (16700,-16250))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o56"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o59">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((17500,-20150), (21900,-16250))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o58"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o61">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((22700,-30550), (27100,-26650))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>3968060</a:LineColor>
+<a:FillColor>13954261</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o60"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o63">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((12300,-25350), (16700,-21450))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o62"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:PhaseSymbol Id="o65">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((17500,-30550), (21900,-26650))</a:Rect>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>3968060</a:LineColor>
+<a:FillColor>13954261</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,11,N</a:FontList>
+<a:ManuallyResized>1</a:ManuallyResized>
+<c:Object>
+<o:Phase Ref="o64"/>
+</c:Object>
+</o:PhaseSymbol>
+<o:RectangleSymbol Id="o66">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((350,-32950), (1250,-32450))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>9396015</a:LineColor>
+<a:FillColor>15982799</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:TextSymbol Id="o67">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Text>Conversationnelle (saisie / validation à l'écran)</a:Text>
+<a:Rect>((1550,-33050), (13050,-32350))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>0</a:LineColor>
+<a:DashStyle>7</a:DashStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:TextSymbol>
+<o:RectangleSymbol Id="o68">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((15350,-32950), (16250,-32450))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>3968060</a:LineColor>
+<a:FillColor>13954261</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:TextSymbol Id="o69">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Text>Automatique (traitement système)</a:Text>
+<a:Rect>((16550,-33050), (28050,-32350))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>0</a:LineColor>
+<a:DashStyle>7</a:DashStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:TextSymbol>
+<o:RectangleSymbol Id="o70">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Rect>((30350,-32950), (31250,-32450))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>693944</a:LineColor>
+<a:FillColor>12120319</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:BrushStyle>1</a:BrushStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:RectangleSymbol>
+<o:TextSymbol Id="o71">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Text>Manuelle (hors système)</a:Text>
+<a:Rect>((31550,-33050), (43050,-32350))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>0</a:LineColor>
+<a:DashStyle>7</a:DashStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:TextSymbol>
+<o:TextSymbol Id="o72">
+<a:CreationDate>1797928235</a:CreationDate>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Text>Hypothèse : l'évaluation des offres (OP4) est confiée à l'agent de gestion faute d'acteur désigné dans le cahier des charges ; à confirmer.</a:Text>
+<a:Rect>((0,-35450), (43300,-33950))</a:Rect>
+<a:TextStyle>4130</a:TextStyle>
+<a:AutoAdjustToText>0</a:AutoAdjustToText>
+<a:LineColor>0</a:LineColor>
+<a:DashStyle>7</a:DashStyle>
+<a:FontName>Arial,11,N</a:FontName>
+<a:ManuallyResized>1</a:ManuallyResized>
+</o:TextSymbol>
+</c:Symbols>
+</o:OrganizationalDiagram>
+</c:OrganizationalDiagrams>
+<c:DefaultDiagram>
+<o:OrganizationalDiagram Ref="o3"/>
+</c:DefaultDiagram>
+<c:Actors>
+<o:Actor Id="o13">
+<a:ObjectID>F0D4E252-4949-4E2F-A886-DAD13A4176AE</a:ObjectID>
+<a:Name>Service demandeur</a:Name>
+<a:Code>SERVICE_DEMANDEUR</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+<o:Actor Id="o16">
+<a:ObjectID>8B164D7A-BD05-4454-8D55-D5D808F02443</a:ObjectID>
+<a:Name>Entreprise soumissionnaire</a:Name>
+<a:Code>ENTREPRISE_SOUMISSIONNAIRE</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+<o:Actor Id="o19">
+<a:ObjectID>58DCA18A-01C6-482D-AE85-2D5AA2FEC5EF</a:ObjectID>
+<a:Name>Agent de gestion</a:Name>
+<a:Code>AGENT_DE_GESTION</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+<o:Actor Id="o22">
+<a:ObjectID>6841ED6D-D2E6-48A9-9676-B6DFD7A7CC06</a:ObjectID>
+<a:Name>Direction du budget</a:Name>
+<a:Code>DIRECTION_DU_BUDGET</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+<o:Actor Id="o25">
+<a:ObjectID>81B46734-6FB8-4301-A04A-917062BE34C3</a:ObjectID>
+<a:Name>Administrateur</a:Name>
+<a:Code>ADMINISTRATEUR</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+<o:Actor Id="o28">
+<a:ObjectID>1351BB76-BA6D-4F07-935C-AF92CA7DD1DB</a:ObjectID>
+<a:Name>Système GID</a:Name>
+<a:Code>SYSTEME_GID</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+</o:Actor>
+</c:Actors>
+<c:Phases>
+<o:Phase Id="o40">
+<a:ObjectID>C43CC92A-E079-4BAD-B398-134EAE1086DC</a:ObjectID>
+<a:Name>Exprime un besoin</a:Name>
+<a:Code>EXPRIME_UN_BESOIN</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Service demandeur
+Phase : manuelle (hors système)
+Opération MCT : —</a:Comment>
+</o:Phase>
+<o:Phase Id="o42">
+<a:ObjectID>2816ED30-40A3-4702-A439-7B8BB2093DE2</a:ObjectID>
+<a:Name>OP1 Enregistrer le besoin</a:Name>
+<a:Code>OP1_ENREGISTRER_LE_BESOIN</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Agent de gestion
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP1 — Enregistrer le besoin</a:Comment>
+</o:Phase>
+<o:Phase Id="o44">
+<a:ObjectID>6AF84F7E-D7BB-4A96-A863-DE6111622965</a:ObjectID>
+<a:Name>OP2 Lancer l'appel d'offres</a:Name>
+<a:Code>OP2_LANCER_L_APPEL_D_OFFRES</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Agent de gestion
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP2 — Lancer l'appel d'offres</a:Comment>
+</o:Phase>
+<o:Phase Id="o46">
+<a:ObjectID>B5E6AAF3-1910-449B-8BA6-C4BC15663AFF</a:ObjectID>
+<a:Name>Dépose son offre avant la date limite</a:Name>
+<a:Code>DEPOSE_SON_OFFRE_AVANT_LA_DATE_LIMITE</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Entreprise soumissionnaire
+Phase : manuelle (hors système)
+Opération MCT : —</a:Comment>
+</o:Phase>
+<o:Phase Id="o48">
+<a:ObjectID>6D9C7DEB-B7AA-46BE-8E03-0F0BD52F12DF</a:ObjectID>
+<a:Name>OP3 Enregistrer l'offre</a:Name>
+<a:Code>OP3_ENREGISTRER_L_OFFRE</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Agent de gestion
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP3 — Enregistrer l'offre</a:Comment>
+</o:Phase>
+<o:Phase Id="o50">
+<a:ObjectID>E88A8B60-159C-4CDC-AF10-9214AEA7AA42</a:ObjectID>
+<a:Name>OP4 Évaluer les offres et désigner la gagnante</a:Name>
+<a:Code>OP4_EVALUER_LES_OFFRES_ET_DESIGNER_LA_GAGNANTE</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Agent de gestion
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP4 — Évaluer les offres et désigner l'offre retenue</a:Comment>
+</o:Phase>
+<o:Phase Id="o52">
+<a:ObjectID>F45DCF18-E510-4A14-AD27-1C43D005BA7A</a:ObjectID>
+<a:Name>Calcul HT, TVA, TTC et RAPPORT_ OFFRE (RG59-64)</a:Name>
+<a:Code>CALCUL_HT_TVA_TTC_ET_RAPPORT_OFFRE_RG59_64</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Système GID
+Phase : automatique (traitement système)
+Opération MCT : —</a:Comment>
+</o:Phase>
+<o:Phase Id="o54">
+<a:ObjectID>C0E9506A-BCCE-4FF2-807C-DAD2E87808C1</a:ObjectID>
+<a:Name>→ OP5 Créer le dossier (MOT 1)</a:Name>
+<a:Code>OP5_CREER_LE_DOSSIER_MOT_1</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Agent de gestion
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP5 — Créer le dossier de dépense</a:Comment>
+</o:Phase>
+<o:Phase Id="o56">
+<a:ObjectID>ACFF6348-0914-4817-9F53-B9F8186823C2</a:ObjectID>
+<a:Name>OP16 Enregistrer un virement</a:Name>
+<a:Code>OP16_ENREGISTRER_UN_VIREMENT</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Direction du budget
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP16 — Enregistrer un virement ou une modification</a:Comment>
+</o:Phase>
+<o:Phase Id="o58">
+<a:ObjectID>26E0B5D5-E08E-4ABA-B0C1-7270771A6143</a:ObjectID>
+<a:Name>OP17 Valider le virement</a:Name>
+<a:Code>OP17_VALIDER_LE_VIREMENT</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Direction du budget
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP17 — Valider le virement</a:Comment>
+</o:Phase>
+<o:Phase Id="o60">
+<a:ObjectID>9D6EB8A7-9F3A-4F49-9248-30729ECE5C9B</a:ObjectID>
+<a:Name>Recalcul crédit ouvert, solde, taux (RG13-17)</a:Name>
+<a:Code>RECALCUL_CREDIT_OUVERT_SOLDE_TAUX_RG13_17</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Système GID
+Phase : automatique (traitement système)
+Opération MCT : —</a:Comment>
+</o:Phase>
+<o:Phase Id="o62">
+<a:ObjectID>DD28C006-DFE6-4CD9-988A-4CE09DC7CAFC</a:ObjectID>
+<a:Name>OP19 Créer le compte utilisateur</a:Name>
+<a:Code>OP19_CREER_LE_COMPTE_UTILISATEUR</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Administrateur
+Phase : conversationnelle (saisie/validation à l'écran)
+Opération MCT : OP19 — Créer le compte utilisateur</a:Comment>
+</o:Phase>
+<o:Phase Id="o64">
+<a:ObjectID>6BE9A4FD-DC33-4AD7-9AFD-9DB11EE932E2</a:ObjectID>
+<a:Name>OP18 Authentifier (certificat, compte actif)</a:Name>
+<a:Code>OP18_AUTHENTIFIER_CERTIFICAT_COMPTE_ACTIF</a:Code>
+<a:CreationDate>1797928235</a:CreationDate>
+<a:Creator>maryame ouargal</a:Creator>
+<a:ModificationDate>1797928235</a:ModificationDate>
+<a:Modifier>maryame ouargal</a:Modifier>
+<a:Comment>Poste : Système GID
+Phase : automatique (traitement système)
+Opération MCT : OP18 — Authentifier l'utilisateur</a:Comment>
+</o:Phase>
+</c:Phases>
+</o:Model>
+</c:Children>
+</o:RootObject>
+
+</Model>
